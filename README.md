@@ -9,7 +9,8 @@ A production-grade, native **Zephyr RTOS** edge AI and multimedia demonstration 
 
 This repository features real-time 2-lane MIPI-CSI2 camera video capture, sub-millisecond on-device acoustic keyword spotting, and ultra-fast 8 ms YOLO face detection.
 
-📄 **[日本語マニュアル (README_ja.md)](README_ja.md)**
+📄 **[日本語マニュアル (README_ja.md)](README_ja.md)**  
+📝 **[TRON → Zephyr Porting Technical Report (PORTING_REPORT.md)](PORTING_REPORT.md)** / **[日本語版 (PORTING_REPORT_ja.md)](PORTING_REPORT_ja.md)**
 
 ---
 
@@ -78,6 +79,8 @@ zephyr/
 ├── d2_test/              # TES D/AVE 2D (DRW) graphics acceleration test
 ├── .gitignore            # Git exclusion rules for Zephyr / CMake builds
 ├── LICENSE.md            # Open-source license terms
+├── PORTING_REPORT.md     # μT-Kernel 3.0 (TRON) -> Zephyr RTOS porting report (English)
+├── PORTING_REPORT_ja.md  # μT-Kernel 3.0 (TRON) -> Zephyr RTOS porting report (Japanese)
 ├── README.md             # Top-level English documentation (this file)
 └── README_ja.md          # Top-level Japanese documentation
 ```

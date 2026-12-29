@@ -7,7 +7,8 @@
 
 本リポジトリは、ルネサス エレクトロニクス製フラッグシップ・マイコン **EK-RA8P1**（Arm Cortex-M85 @ 1.0 GHz + Arm Ethos-U55 NPU + D/AVE 2D GPU）上で動作する、**Zephyr RTOS** ネイティブのエッジAIおよびマルチメディア・パイプラインの包括的なプロジェクト集です。
 
-📄 **[English Version (README.md)](README.md)**
+📄 **[English Version (README.md)](README.md)**  
+📝 **[μT-Kernel 3.0 (TRON) → Zephyr 移植技術レポート (PORTING_REPORT_ja.md)](PORTING_REPORT_ja.md)** / **[English (PORTING_REPORT.md)](PORTING_REPORT.md)**
 
 ---
 
@@ -78,6 +79,8 @@ zephyr/
 ├── d2_test/              # TES D/AVE 2D (DRW) グラフィックスアクセラレータ基本描画
 ├── .gitignore            # Zephyr / CMake ビルド中間ファイル除外設定
 ├── LICENSE.md            # オープンソース・ライセンス条項
+├── PORTING_REPORT.md     # TRON → Zephyr 移植技術レポート (English)
+├── PORTING_REPORT_ja.md  # TRON → Zephyr 移植技術レポート (日本語)
 ├── README.md             # 総合マニュアル (English)
 └── README_ja.md          # 総合マニュアル (日本語・本ドキュメント)
 ```
