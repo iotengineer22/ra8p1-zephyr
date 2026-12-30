@@ -9,8 +9,13 @@ A production-grade, native **Zephyr RTOS** edge AI and multimedia demonstration 
 
 This repository features real-time 2-lane MIPI-CSI2 camera video capture, sub-millisecond on-device acoustic keyword spotting, and ultra-fast 8 ms YOLO face detection.
 
-📄 **[日本語マニュアル (README_ja.md)](README_ja.md)**  
-📝 **[TRON → Zephyr Porting Technical Report (PORTING_REPORT.md)](PORTING_REPORT.md)** / **[日本語版 (PORTING_REPORT_ja.md)](PORTING_REPORT_ja.md)**
+> **Porting Test from μT-Kernel 3.0 (TRON) to Zephyr RTOS**  
+> This repository also serves as a hands-on **porting and evaluation test from μT-Kernel 3.0 (TRON) to Zephyr RTOS** on the exact same EK-RA8P1 hardware. The original TRON repositories and our detailed porting report are available below:
+> - **Original TRON (Vision / MIPI-CSI2 / YOLO / D/AVE 2D)**: [iotengineer22/tron-npu](https://github.com/iotengineer22/tron-npu)
+> - **Original TRON (Audio / PDM Mic / Edge Impulse)**: [iotengineer22/tron-ei](https://github.com/iotengineer22/tron-ei)
+> - **Porting Technical Report**: [PORTING_REPORT.md](PORTING_REPORT.md) / [日本語版 (PORTING_REPORT_ja.md)](PORTING_REPORT_ja.md)
+
+📄 **[日本語マニュアル (README_ja.md)](README_ja.md)**
 
 ---
 

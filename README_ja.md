@@ -7,8 +7,13 @@
 
 本リポジトリは、ルネサス エレクトロニクス製フラッグシップ・マイコン **EK-RA8P1**（Arm Cortex-M85 @ 1.0 GHz + Arm Ethos-U55 NPU + D/AVE 2D GPU）上で動作する、**Zephyr RTOS** ネイティブのエッジAIおよびマルチメディア・パイプラインの包括的なプロジェクト集です。
 
-📄 **[English Version (README.md)](README.md)**  
-📝 **[μT-Kernel 3.0 (TRON) → Zephyr 移植技術レポート (PORTING_REPORT_ja.md)](PORTING_REPORT_ja.md)** / **[English (PORTING_REPORT.md)](PORTING_REPORT.md)**
+> **μT-Kernel 3.0（TRON）から Zephyr RTOS への移植検証プロジェクト**  
+> 本リポジトリは、同一の EK-RA8P1 ハードウェア上で構築した **μT-Kernel 3.0（TRON）版プロジェクトを Zephyr RTOS へ移植・動作検証するテスト** も兼ねています。移植元の TRON リポジトリおよび詳細な移植レポートは以下をご参照ください。
+> - **移植元 TRON（画像 AI / MIPI-CSI2 / YOLO / D/AVE 2D）**: [iotengineer22/tron-npu](https://github.com/iotengineer22/tron-npu)
+> - **移植元 TRON（音声 AI / PDM マイク / Edge Impulse）**: [iotengineer22/tron-ei](https://github.com/iotengineer22/tron-ei)
+> - **移植技術レポート**: [PORTING_REPORT_ja.md](PORTING_REPORT_ja.md) / [English (PORTING_REPORT.md)](PORTING_REPORT.md)
+
+📄 **[English Version (README.md)](README.md)**
 
 ---
 
